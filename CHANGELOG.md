@@ -1,3 +1,14 @@
+## 4.1.4 (2026-11-28)
+
+### Dependency updates
+
+- update dependency gradle to v9.9.3 (#36) ([94102](https://github.com/tomasbjerre/violations-command-line/commit/9410246520d623c) renovate[bot])  
+- update dependency gradle to v9.9.2 (#35) ([c6681](https://github.com/tomasbjerre/violations-command-line/commit/c668120c3976de0) renovate[bot])  
+- update dependency tools.jackson.core:jackson-databind to v3.3.0 (#34) ([6ce83](https://github.com/tomasbjerre/violations-command-line/commit/6ce83114a5d7d08) renovate[bot])  
+- update dependency gradle to v9.9.1 (#33) ([36d4a](https://github.com/tomasbjerre/violations-command-line/commit/36d4aed0e414370) renovate[bot])  
+- update dependency gradle to v9.9.0 (#32) ([0baea](https://github.com/tomasbjerre/violations-command-line/commit/0baeaf5cbb6728e) renovate[bot])  
+- update dependency se.bjurr.violations:violations-git-lib-transitives to v2.7.4 (#31) ([4599a](https://github.com/tomasbjerre/violations-command-line/commit/4599a2643cef55e) renovate[bot])  
+- update plugin se.bjurr.gradle.bundle-command-shadow to v2.4.5 (#30) ([9d910](https://github.com/tomasbjerre/violations-command-line/commit/9d9109c745f9c59) renovate[bot])  
 ## 4.1.3 (2026-10-24)
 
 ### Bug Fixes
